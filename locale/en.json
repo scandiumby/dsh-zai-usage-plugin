@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Z.ai usage and quota",
+    "description": "Shows GLM Coding Plan usage (5-hour and weekly credit windows, 24-hour token statistics, monthly tool calls, plan) in a pill under the session composer for z.ai / BigModel routes such as zai-coding-cn. The API key is resolved at request time from the existing provider credential (ZAI_CODING_CN_API_KEY / ZAI_API_KEY) and is never stored by the plugin.",
+    "detail": "docs/DETAIL.md"
+  }
+}

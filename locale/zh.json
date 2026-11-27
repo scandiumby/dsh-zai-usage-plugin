@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Z.ai 用量与额度",
+    "description": "在会话输入框下方显示 GLM Coding Plan 的用量（5 小时与每周额度（积分）、24 小时 Token 统计、每月工具调用、套餐）。支持 zai-coding-cn 等 z.ai / BigModel 路由。API Key 在请求时从已配置的提供商凭据（ZAI_CODING_CN_API_KEY / ZAI_API_KEY）解析，插件不会保存。",
+    "detail": "docs/DETAIL.md"
+  }
+}

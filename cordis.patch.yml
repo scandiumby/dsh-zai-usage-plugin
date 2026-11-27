@@ -1,0 +1,17 @@
+# Provider route `zai-coding-cn` (package @deepseek-ai/dsh-llm-pi-ai, already in
+# the profile) is the default source of the API key reference; the route itself
+# stays configured in dsh-llm-pi-ai — this bundle only reads its credential.
+- insert:
+    - id: zai-usage
+      name: '@ek/dsh-zai-usage-plugin'
+      config:
+        defaultProvider: zai-coding-cn
+        routes:
+          zai-coding-cn:
+            label: BigModel GLM Coding Plan
+            apiRoot: https://open.bigmodel.cn
+            apiKeyEnv: ZAI_CODING_CN_API_KEY
+          zai:
+            label: Z.ai GLM Coding Plan
+            apiRoot: https://api.z.ai
+            apiKeyEnv: ZAI_API_KEY

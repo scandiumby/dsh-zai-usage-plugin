@@ -1,0 +1,28 @@
+{
+  "name": "@ek/dsh-zai-usage-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Z.ai / BigModel GLM Coding Plan usage and quota pill under the session composer",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:watch": "node --test --watch test/*.test.mjs",
+    "check": "node --check index.js && node --check client.js"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    },
+    "providers": ["zai-coding-cn", "zai"]
+  }
+}
